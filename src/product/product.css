@@ -1,0 +1,12 @@
+.product-card{
+    height: auto;
+    width: 100%; 
+    background-color:whitesmoke;
+    display: flex;
+    flex-direction: column;
+    border-radius: 2%;   
+}
+img{
+    height: 250px;
+    width: 100%;
+}
